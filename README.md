@@ -165,8 +165,6 @@ feather_teleop/
   parts/                  what a demonstration drives: arms, base, neck, torso, cameras, display, and the joysticks they read
 ```
 
-`meta_quest_teleop/` is an earlier, separate teleoperation with its own headset app. Nothing here depends on it.
-
 ## License
 
 Apache-2.0. [NOTICE](NOTICE) credits DROID, whose controller logic and solver are ported here, and oculus_reader, whose headset app this package reads.

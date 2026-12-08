@@ -23,7 +23,7 @@ include = ["feather_teleop*"]
 
 [tool.ruff]
 line-length = 120
-extend-exclude = ["feathersdk_new", "meta_quest_teleop"]
+extend-exclude = ["feathersdk_new"]
 target-version = "py310"
 
 [tool.ruff.lint]
